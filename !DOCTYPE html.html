@@ -1,0 +1,45 @@
+10.05 22:32
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>这里啥也没有</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+        .text {
+            font-size: 3em;
+            font-weight: bold;
+            background: linear-gradient(90deg, #ff2a6d, #ff9a8b, #feca57, #48dbfb, #ff9ff3);
+            background-size: 500%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: 
+                scroll 12s linear infinite,
+                colorShift 8s ease infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        @keyframes colorShift {
+            0% { background-position: 0%; }
+            100% { background-position: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="text">这里啥也没有</div>
+</body>
+</html>
+
